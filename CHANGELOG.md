@@ -4,6 +4,13 @@ Los cambios se registran del más reciente al más antiguo.
 
 ## Sprint 2
 
+### [Ejercicio 1]
+
+- Creación de la rama `Sprint_2` a partir de `Sprint_1`.
+- Nuevas carpetas `database`, `models` y `migrations/sql`.
+- `requirements.txt` con SQLAlchemy y python-dotenv.
+- README actualizado al Sprint 2 (objetivo, introducción y contexto).
+
 [Ejercicio 08]
 - Opción "Obtener cotizaciones por API" en el menú de cotizaciones del dólar:
   llama a `obtener_cotizaciones()` y muestra las cotizaciones registradas.
